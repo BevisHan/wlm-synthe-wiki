@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "tabs": [
+    {
+      "id": "all-items",
+      "label": "全部装备",
+      "icon": "📦",
+      "renderer": "renderAllItems",
+      "description": "全部 1248 个装备，支持搜索、物属过滤、等级过滤"
+    },
+    {
+      "id": "common-items",
+      "label": "常用装备",
+      "icon": "⭐",
+      "renderer": "renderCommonItems",
+      "description": "按推荐配方标注的常用装备视图"
+    },
+    {
+      "id": "recipe-calc",
+      "label": "试算表",
+      "icon": "🧪",
+      "renderer": "renderRecipeCalc",
+      "description": "按主属+副属+等级范围查询配方"
+    },
+    {
+      "id": "dungeon-tree",
+      "label": "副本材料合成树",
+      "icon": "🌳",
+      "renderer": "renderDungeonTree",
+      "description": "43 个副本材料 → 可合成装备的树状视图"
+    },
+    {
+      "id": "credits",
+      "label": "资料鸣谢",
+      "icon": "🙏",
+      "renderer": "renderCredits",
+      "description": "配方资料来源致谢与版本说明"
+    }
+  ],
+  "futureTabs": [
+    {
+      "hint": "未来扩展位 - 想加新 tab 时按这个格式在 tabs 数组里追加一条",
+      "schema": {
+        "id": "unique-id-kebab-case",
+        "label": "显示名",
+        "icon": "emoji",
+        "renderer": "renderXxx (必须与 modules/xxx.js 里 registerRenderer 的 id 一致)",
+        "description": "鼠标悬停提示"
+      }
+    }
+  ]
+}

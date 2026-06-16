@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>飘流幻境M·新炼金百科</title>
+  <meta name="description" content="飘流幻境M 装备合成配方 wiki — 1248 个装备、43 个副本材料、634 个材料反向索引。社区开放版本。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧪</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">
+        <span class="logo">🧪</span>
+        飘流幻境M·新炼金百科
+        <span class="version-badge" id="versionBadge">v0.1.1</span>
+      </h1>
+      <p class="site-subtitle">
+        <span id="totalItems">—</span> 个装备 ·
+        <span id="totalDungeonMats">—</span> 个副本材料 ·
+        <span id="totalReverse">—</span> 个合成材料
+      </p>
+    </div>
+  </header>
+
+  <nav class="tab-bar" id="tabBar" aria-label="主导航"></nav>
+
+  <main class="main-content">
+    <div id="tabContainer" class="tab-container">
+      <div class="loading">加载中…</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      本站数据由 <a id="sourceLink" href="#" target="_blank" rel="noopener">原作社区</a> 整理 ·
+      开放为社区共享版本 ·
+      <a href="https://github.com/BevisHan/wlm-synthe-wiki" target="_blank" rel="noopener">GitHub</a>
+    </p>
+    <p class="footer-meta" id="footerMeta">最后更新 —</p>
+  </footer>
+
+  <!-- 加载顺序：main.js 必须最先，定义全局 registerRenderer API -->
+  <script src="modules/main.js"></script>
+  <script src="modules/all-items.js"></script>
+  <script src="modules/common-items.js"></script>
+  <script src="modules/recipe-calc.js"></script>
+  <script src="modules/dungeon-tree.js"></script>
+  <script src="modules/credits.js"></script>
+</body>
+</html>
